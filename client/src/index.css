@@ -1,8 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
-
 @custom-variant dark (&:is(.dark *));
 
 *{
@@ -75,8 +75,80 @@ ul{
   --radius-3xl:calc(var(--radius) * 2.2);
   --radius-4xl:calc(var(--radius) * 2.6);
 }
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+html{
+
+  scroll-behavior:smooth;
+
+}
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:var(--background);
+
+  color:var(--text);
+
+  overflow-x:hidden;
+
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+  font-family:'Cormorant Garamond',serif;
+
+  color:var(--heading);
+
+}
+.container{
+
+  width:100%;
+
+  max-width:1440px;
+
+  margin:auto;
+
+  padding-left:32px;
+
+  padding-right:32px;
+
+}
 
 :root {
+
+
+  /* Backgrounds */
+
+  --background: #FFF9F4;
+
+  --surface: #FFFFFF;
+
+  /* Primary */
+
+  --primary: #7B1E3A;
+
+  --primary-dark: #65172F;
+
+  /* Accent */
+
+  --gold: #C89B5E;
+
+  /* Text */
+
+  --heading: #2F2018;
+
+  --text: #6E625C;
+
+  --border: #E8D8C5;
+
   --background:oklch(1 0 0);
   --foreground:oklch(0.145 0 0);
   --card:oklch(1 0 0);
