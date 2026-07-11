@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* ---------- Theme ---------- */
+
+@theme {
+
+  --color-primary: #D56D98;
+  --color-primary-dark: #B85582;
+
+  --color-secondary: #FCF6F4;
+
+  --color-accent: #E6B96D;
+
+  --color-heading: #352330;
+
+  --color-text: #6D6067;
+
+  --color-background: #FFFDFB;
+
+  --color-card: #FFFFFF;
+
+}
+
+/* ---------- Base ---------- */
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:"Inter",sans-serif;
+
+  background:#FFFDFB;
+
+  color:#352330;
+
+  overflow-x:hidden;
+
+}
+
+h1,h2,h3,h4,h5,h6{
+
+  font-family:"Playfair Display",serif;
+
+}
+
+*{
+
+  box-sizing:border-box;
+
+}
+
+/* ---------- Utilities ---------- */
+
+@layer utilities {
+
+  /* Primary Gradient */
+
+  .gradient-primary{
+
+    background:linear-gradient(
+      135deg,
+      #D56D98 0%,
+      #B85582 100%
+    );
+
+  }
+
+  /* Soft Background */
+
+  .gradient-soft{
+
+    background:linear-gradient(
+      180deg,
+      #FFFDFB 0%,
+      #FCF7F8 45%,
+      #FFFDFB 100%
+    );
+
+  }
+
+  /* Gold Gradient */
+
+  .gradient-gold{
+
+    background:linear-gradient(
+      135deg,
+      #E6B96D,
+      #DDAE59
+    );
+
+  }
+
+  /* Text Gradient */
+
+  .text-gradient{
+
+    background:linear-gradient(
+      135deg,
+      #D56D98,
+      #B44E9E
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    background-clip:text;
+
+    color:transparent;
+
+  }
+
+  /* Glow */
+
+  .shadow-glow{
+
+    box-shadow:
+      0 12px 40px rgba(212,108,151,.35);
+
+  }
+
+  /* Large Glow */
+
+  .shadow-glow-lg{
+
+    box-shadow:
+      0 30px 70px rgba(212,108,151,.30);
+
+  }
+
+  /* Glass Effect */
+
+  .glass{
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+  }
+
+  /* Premium Card */
+
+  .card-premium{
+
+    background:white;
+
+    border-radius:28px;
+
+    border:1px solid #F5E9EE;
+
+    box-shadow:
+      0 15px 45px rgba(0,0,0,.05);
+
+  }
+
+}
