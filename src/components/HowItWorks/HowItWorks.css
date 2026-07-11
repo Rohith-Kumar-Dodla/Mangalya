@@ -1,0 +1,73 @@
+.how {
+    padding: 90px 8%;
+    background: #fff;
+    text-align: center;
+}
+
+.how h2 {
+    font-size: 42px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.how-subtitle {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    color: #666;
+    font-size: 18px;
+}
+
+.how-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.how-card {
+    background: #fff8fa;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.how-card:hover {
+    transform: translateY(-8px);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    margin: auto;
+    border-radius: 50%;
+    background: #E91E63;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.how-card h3 {
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.how-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+    .how-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .how-grid {
+        grid-template-columns: 1fr;
+    }
+}

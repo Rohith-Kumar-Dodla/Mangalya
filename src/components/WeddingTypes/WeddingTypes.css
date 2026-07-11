@@ -1,0 +1,70 @@
+.wedding-types {
+    padding: 80px 8%;
+    background: #fff8fa;
+    text-align: center;
+}
+
+.wedding-types h2 {
+    font-size: 42px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    color: #666;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.types-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.type-card {
+    width: 280px;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.type-card:hover {
+    transform: translateY(-8px);
+}
+
+.type-icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.type-card h3 {
+    color: #E91E63;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.type-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.explore-btn {
+    background: #E91E63;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.explore-btn:hover {
+    background: #c2185b;
+}

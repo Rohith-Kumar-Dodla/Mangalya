@@ -1,0 +1,50 @@
+.faq {
+    padding: 80px 8%;
+    background: #fff8fa;
+    text-align: center;
+}
+
+.faq h2 {
+    font-size: 42px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.faq-subtitle {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    color: #666;
+    font-size: 18px;
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-item {
+    background: #fff;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    padding: 18px 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+    text-align: left;
+}
+
+.faq-item summary {
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #E91E63;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item p {
+    margin-top: 15px;
+    color: #555;
+    line-height: 1.7;
+}
